@@ -3,7 +3,7 @@
 
 Cryptology Course Work 1: a web interface for AES encryption and decryption.
 
-**Live app:** <your-app-link>  
+**Live app:** https://aes-encryption.streamlit.app/
 If the app is asleep, click the wake-up button and wait a moment.
 
 ## Features
